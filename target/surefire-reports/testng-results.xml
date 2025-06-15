@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-14T05:45:02 GMT-07:00" name="Suite" finished-at="2025-06-14T05:45:28 GMT-07:00" duration-ms="25302">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="test2ErrorValidation.LoginErrorValidation()[pri:0, instance:seleniumpract.test2ErrorValidation@69ee81fc]" name="LoginErrorValidation" class="seleniumpract.test2ErrorValidation"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="test.TestMethod(java.util.HashMap)[pri:0, instance:seleniumpract.test@5b799640]" name="TestMethod" class="seleniumpract.test"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2025-06-14T05:45:02 GMT-07:00" name="Error Validationt" finished-at="2025-06-14T05:45:17 GMT-07:00" duration-ms="14615">
+      <class name="seleniumpract.test2ErrorValidation">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:seleniumpract.test2ErrorValidation@69ee81fc]" started-at="2025-06-14T05:45:02 GMT-07:00" name="launchApplication" finished-at="2025-06-14T05:45:09 GMT-07:00" duration-ms="6226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="LoginErrorValidation()[pri:0, instance:seleniumpract.test2ErrorValidation@69ee81fc]" started-at="2025-06-14T05:45:09 GMT-07:00" name="LoginErrorValidation" finished-at="2025-06-14T05:45:09 GMT-07:00" duration-ms="985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:seleniumpract.test2ErrorValidation@69ee81fc]" started-at="2025-06-14T05:45:10 GMT-07:00" name="tearDown" finished-at="2025-06-14T05:45:10 GMT-07:00" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:seleniumpract.test2ErrorValidation@69ee81fc]" started-at="2025-06-14T05:45:10 GMT-07:00" name="launchApplication" finished-at="2025-06-14T05:45:13 GMT-07:00" duration-ms="3484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="ProductErrorValidation()[pri:0, instance:seleniumpract.test2ErrorValidation@69ee81fc]" started-at="2025-06-14T05:45:13 GMT-07:00" name="ProductErrorValidation" finished-at="2025-06-14T05:45:16 GMT-07:00" duration-ms="3006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProductErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:seleniumpract.test2ErrorValidation@69ee81fc]" started-at="2025-06-14T05:45:16 GMT-07:00" name="tearDown" finished-at="2025-06-14T05:45:17 GMT-07:00" duration-ms="551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- seleniumpract.test2ErrorValidation -->
+    </test> <!-- Error Validationt -->
+    <test started-at="2025-06-14T05:45:02 GMT-07:00" name="Submit Order Test" finished-at="2025-06-14T05:45:28 GMT-07:00" duration-ms="25302">
+      <class name="seleniumpract.test">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:seleniumpract.test@5b799640]" started-at="2025-06-14T05:45:03 GMT-07:00" name="launchApplication" finished-at="2025-06-14T05:45:09 GMT-07:00" duration-ms="6166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="TestMethod(java.util.HashMap)[pri:0, instance:seleniumpract.test@5b799640]" started-at="2025-06-14T05:45:09 GMT-07:00" name="TestMethod" data-provider="getData" finished-at="2025-06-14T05:45:14 GMT-07:00" duration-ms="4710" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Qatest@9032, product=ZARA COAT 3, email=ramesha.simha32@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethod -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:seleniumpract.test@5b799640]" started-at="2025-06-14T05:45:14 GMT-07:00" name="tearDown" finished-at="2025-06-14T05:45:14 GMT-07:00" duration-ms="332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:seleniumpract.test@5b799640]" started-at="2025-06-14T05:45:14 GMT-07:00" name="launchApplication" finished-at="2025-06-14T05:45:18 GMT-07:00" duration-ms="3598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="TestMethod(java.util.HashMap)[pri:0, instance:seleniumpract.test@5b799640]" started-at="2025-06-14T05:45:18 GMT-07:00" name="TestMethod" data-provider="getData" finished-at="2025-06-14T05:45:22 GMT-07:00" duration-ms="4493" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Qatest9032!, product=ADIDAS ORIGINAL, email=ramesha.np9032@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestMethod -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:seleniumpract.test@5b799640]" started-at="2025-06-14T05:45:22 GMT-07:00" name="tearDown" finished-at="2025-06-14T05:45:22 GMT-07:00" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:seleniumpract.test@5b799640]" started-at="2025-06-14T05:45:22 GMT-07:00" name="launchApplication" finished-at="2025-06-14T05:45:26 GMT-07:00" duration-ms="3563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryTest()[pri:0, instance:seleniumpract.test@5b799640]" started-at="2025-06-14T05:45:26 GMT-07:00" name="OrderHistoryTest" finished-at="2025-06-14T05:45:27 GMT-07:00" depends-on-methods="seleniumpract.test.TestMethod" duration-ms="1076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:seleniumpract.test@5b799640]" started-at="2025-06-14T05:45:27 GMT-07:00" name="tearDown" finished-at="2025-06-14T05:45:28 GMT-07:00" duration-ms="582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- seleniumpract.test -->
+    </test> <!-- Submit Order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
