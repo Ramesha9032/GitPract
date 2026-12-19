@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;error.xml&apos; to &apos;TestSuits&apos;&#x0D;&#x0A;- Original project: &apos;seleniumpract_frameWork4&apos;&#x0D;&#x0A;- Destination element: &apos;TestSuits&apos;&#x0D;&#x0A;- Original element: &apos;error.xml&apos;" description="Copy file" element1="TestSuits/error.xml" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1748331806642" target="/seleniumpract_frameWork4/TestSuits" units="0" version="1.0"/>
+</session>

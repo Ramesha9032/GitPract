@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;seleniumpract_frameWork6.1_globalPar2&apos; to &apos;seleniumpract_frameWork6.1_globalPar_batch&apos;" description="Rename resource &apos;seleniumpract_frameWork6.1_globalPar2&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/seleniumpract_frameWork6.1_globalPar2" name="seleniumpract_frameWork6.1_globalPar_batch" stamp="1749903253851" updateReferences="true"/>
+</session>

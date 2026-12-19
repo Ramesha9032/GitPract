@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.testng.eclipse.launchconfig">
+    <stringAttribute key="org.eclipse.jdt.launching.CLASSPATH_PROVIDER" value="org.eclipse.m2e.launchconfig.classpathProvider"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="org.testng.remote.RemoteTestNG"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="seleniumpract_frameWork6.1_globalPar"/>
+    <stringAttribute key="org.eclipse.jdt.launching.SOURCE_PATH_PROVIDER" value="org.eclipse.m2e.launchconfig.sourcepathProvider"/>
+    <mapAttribute key="org.testng.eclipse.ALL_CLASS_METHODS">
+        <mapEntry key="ObstractComp.ObstractComponent" value="waitForElementToAppear;waitForElementToDisappear;waitForElementToAppear;ObstractComponent;goToCartPage;goToOrdersPage"/>
+        <mapEntry key="Selenium.TestComponent.BaseTest" value="launchApplication;tearDown;intializeDriver;getScreenshot;getJsondatetoMap"/>
+        <mapEntry key="Selenium.TestComponent.listeners" value="onFinish;onTestStart;onTestFailure;onTestSkipped;onTestSuccess;onStart"/>
+        <mapEntry key="Selenium.resources.ExtentReporterNG" value="getReportObject"/>
+        <mapEntry key="seleniumpract.Standaloan_test" value="main"/>
+        <mapEntry key="seleniumpract.test" value="OrderHistoryTest;TestMethod;getData"/>
+        <mapEntry key="seleniumpract.test2ErrorValidation" value="ProductErrorValidation;LoginErrorValidation"/>
+        <mapEntry key="seleniumpract_PageObject.CartPage" value="VerifyProductDisplay;CartPage;goToCheckout"/>
+        <mapEntry key="seleniumpract_PageObject.CheckoutPage" value="selectCountry;submitOrder;CheckoutPage"/>
+        <mapEntry key="seleniumpract_PageObject.ConfirmationPage" value="ConfirmationPage;getConfirmationMessage"/>
+        <mapEntry key="seleniumpract_PageObject.Landing_Page" value="Landing_Page;gotoURL;getErrormessage;loginApplication"/>
+        <mapEntry key="seleniumpract_PageObject.OrderPage" value="VerifyOrderDisplay;goToCheckout;OrderPage"/>
+        <mapEntry key="seleniumpract_PageObject.Product_catlog" value="getProductList;Product_catlog;addProductToCart;getProductByName"/>
+    </mapAttribute>
+    <listAttribute key="org.testng.eclipse.CLASS_TEST_LIST">
+        <listEntry value="Selenium.TestComponent.listeners"/>
+        <listEntry value="seleniumpract.Standaloan_test"/>
+        <listEntry value="ObstractComp.ObstractComponent"/>
+        <listEntry value="seleniumpract.test"/>
+        <listEntry value="Selenium.resources.ExtentReporterNG"/>
+        <listEntry value="seleniumpract_PageObject.ConfirmationPage"/>
+        <listEntry value="Selenium.TestComponent.BaseTest"/>
+        <listEntry value="seleniumpract.test2ErrorValidation"/>
+        <listEntry value="seleniumpract_PageObject.CheckoutPage"/>
+        <listEntry value="seleniumpract_PageObject.OrderPage"/>
+        <listEntry value="Test.data.DataReader"/>
+        <listEntry value="seleniumpract_PageObject.Product_catlog"/>
+        <listEntry value="seleniumpract_PageObject.Landing_Page"/>
+        <listEntry value="seleniumpract_PageObject.CartPage"/>
+    </listAttribute>
+    <listAttribute key="org.testng.eclipse.METHOD_TEST_LIST"/>
+    <listAttribute key="org.testng.eclipse.PACKAGE_TEST_LIST"/>
+    <stringAttribute key="org.testng.eclipse.PRE_DEFINED_LISTENERS" value=""/>
+    <intAttribute key="org.testng.eclipse.TYPE" value="1"/>
+</launchConfiguration>

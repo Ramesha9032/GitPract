@@ -1,0 +1,69 @@
+package seleniumpract;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.FluentWait;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import Selenium.TestComponent.BaseTest;
+import io.github.bonigarcia.wdm.WebDriverManager;
+import seleniumpract_PageObject.CartPage;
+import seleniumpract_PageObject.CheckoutPage;
+import seleniumpract_PageObject.ConfirmationPage;
+import seleniumpract_PageObject.Landing_Page;
+import seleniumpract_PageObject.OrderPage;
+import seleniumpract_PageObject.Product_catlog;
+
+import org.openqa.selenium.chrome.ChromeOptions;
+
+import static org.junit.Assert.assertTrue;
+
+import java.io.IOException;
+import java.time.Duration;
+import java.util.List;
+import org.openqa.selenium.interactions.Actions;
+
+
+public class test extends BaseTest {
+	String productName = "ZARA COAT 3";
+	//public static void main(String[] args) throws InterruptedException {
+	@Test
+	public void TestMethod() throws IOException, InterruptedException {
+		// TODO Auto-generated method stub
+		
+		//Landing_Page LandingPage = launchApplication(); // will get error if not changed above main method to static//we removed due to @beformethod in base class
+Product_catlog Product_catlog = LandingPage.loginApplication("ramesha.simha32@gmail.com", "Qatest@9032");
+//Product_catlog Product_catlog = new Product_catlog(driver); object created in landing_page class (line-40)
+List<WebElement> products= Product_catlog.getProductList();
+Product_catlog.addProductToCart(productName);
+driver.manage().window().maximize();
+CartPage cartPage = Product_catlog.goToCartPage(); 
+Boolean match = cartPage.VerifyProductDisplay(productName);
+Assert.assertTrue(match);
+CheckoutPage checkoutPage = cartPage.goToCheckout();
+checkoutPage.selectCountry("india");
+JavascriptExecutor js = (JavascriptExecutor) driver;
+js.executeScript("document.body.style.zoom='80%'");
+Thread.sleep(20);
+ConfirmationPage confirmationPage = checkoutPage.submitOrder();
+Thread.sleep(10);
+String confirmMessage = confirmationPage.getConfirmationMessage();
+Assert.assertTrue(confirmMessage.equalsIgnoreCase("Thankyou for the order."));
+//driver.close(); //we removed due to @beformethod in base class
+
+}
+	@Test(dependsOnMethods= {"TestMethod"})
+	public void OrderHistoryTest() {
+		Product_catlog Product_catlog = LandingPage.loginApplication("ramesha.simha32@gmail.com", "Qatest@9032");
+		OrderPage orderpage = Product_catlog.goToOrdersPage();
+		Assert.assertTrue(orderpage.VerifyOrderDisplay(productName));
+		
+	}
+	
+}

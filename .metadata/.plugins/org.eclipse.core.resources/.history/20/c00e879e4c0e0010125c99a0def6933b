@@ -1,0 +1,5 @@
+package Selenium.TestComponent;
+
+public class BaseTest {
+
+}
